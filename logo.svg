@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108">
+  <defs>
+    <mask id="cut" maskUnits="userSpaceOnUse" x="0" y="0" width="108" height="108">
+      <rect width="108" height="108" fill="#fff"/>
+      <rect x="42.5" y="30" width="3.5" height="48" fill="#000"/>
+      <rect x="50.5" y="44.5" width="17" height="5" rx="2.5" fill="#000"/>
+      <rect x="50.5" y="57.5" width="11" height="5" rx="2.5" fill="#000"/>
+    </mask>
+  </defs>
+  <rect width="108" height="108" rx="26" fill="#C2410C"/>
+  <g transform="translate(54 54) scale(1.3) translate(-55 -54)"><path mask="url(#cut)" fill="#fff" d="M39 32h13a22 22 0 0 1 0 44H39a3 3 0 0 1-3-3V35a3 3 0 0 1 3-3z"/></g>
+</svg>

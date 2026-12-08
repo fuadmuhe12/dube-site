@@ -1,11 +1,44 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Dube</title><link rel="stylesheet" href="style.css"></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#C2410C"><link rel="stylesheet" href="style.css"><title>Dube – the shop credit book</title>
+<meta name="description" content="Dube is an offline-first credit book for small shops in Ethiopia."></head>
 <body>
-<h1>Dube</h1>
-<p>Dube is a credit book for small shops in Ethiopia. Shop owners record what customers take on credit and what they pay back, on an Android phone that works offline and syncs when it can.</p>
-<h2>Dube Backups</h2>
-<p>"Dube Backups" is the tool the Dube team uses to keep encrypted copies of its own servers in the team's Google Drive. It only creates and reads the backup files it made itself. It does not open, list or change any other file in Google Drive, and it is not used by shop owners or customers.</p>
-<p><a href="privacy.html">Privacy policy</a></p>
-<footer>Dube</footer>
+<header class="top"><div class="wrap"><a class="brand" href="./"><img src="logo.svg" alt="">Dube</a><nav><a href="./#features">Features</a><a href="./#backups">Backups</a><a href="privacy.html">Privacy</a></nav></div></header>
+<main>
+<section class="hero"><div class="wrap">
+  <div>
+    <span class="eyebrow">For small shops in Ethiopia</span>
+    <h1>Your shop's credit book, <span class="am">ዱቤ</span>, on your phone.</h1>
+    <p class="lead">Dube records what customers take on credit and what they pay back. It works without internet, and it syncs safely when a connection comes back.</p>
+  </div>
+  <div class="hero-art"><img src="logo.svg" alt="Dube logo"></div>
+</div></section>
+
+<section id="features"><div class="wrap">
+  <h2>Built for the counter</h2>
+  <p class="sub">Fast to use while serving a customer, and clear about who owes what.</p>
+  <div class="grid">
+    <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M8 7h8M8 11h6"/></svg></div><h3>Every customer's balance</h3><p>Credit and payments per customer, with a running balance and a full history.</p></div>
+    <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 1l22 22"/><path d="M16.7 11.1A10.9 10.9 0 0 1 19 12.5M5 12.5a10.9 10.9 0 0 1 5.2-2.4M10.7 5.1A16 16 0 0 1 22.6 9M1.4 9a15.9 15.9 0 0 1 4.3-2.6M8.5 16.1a6 6 0 0 1 7 0M12 20h.01"/></svg></div><h3>Works offline</h3><p>Keep recording with no signal. Changes sync to the server when the phone is back online.</p></div>
+    <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></div><h3>Shop helpers</h3><p>Helpers can record entries on their own phone, and the owner sees who did what.</p></div>
+    <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h18M3 12h18M3 17h12"/></svg></div><h3>Stock</h3><p>Track phones and other items in stock, and record cash or bank sales.</p></div>
+    <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div><h3>Amharic and English</h3><p>Everyday words that shop owners already use.</p></div>
+    <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg></div><h3>Undo with a preview</h3><p>Pick a point in time and see exactly which entries will be removed first.</p></div>
+  </div>
+</div></section>
+
+<section id="backups" class="band"><div class="wrap split">
+  <div>
+    <h2>Dube Backups</h2>
+    <p class="sub">The tool the Dube team uses to keep copies of its own servers in the team's Google Drive. Shop owners and customers never use it.</p>
+    <a class="btn" href="privacy.html">Read the privacy policy</a>
+  </div>
+  <ul class="checks">
+    <li><b>Only its own files.</b> It can open only the backup files it created in Google Drive, nothing else.</li>
+    <li><b>Encrypted first.</b> Files are encrypted on the server before upload. Google sees only scrambled names and contents.</li>
+    <li><b>Tested every time.</b> Each backup is restored into a test database and checked.</li>
+    <li><b>Never shared.</b> No data is sold, shared or used for anything except restoring Dube's servers.</li>
+  </ul>
+</div></section>
+</main>
+<footer><div class="wrap"><span class="brand"><img src="logo.svg" alt="">Dube</span><span>A credit book for small shops in Ethiopia · <a href="privacy.html">Privacy policy</a></span></div></footer>
 </body></html>
